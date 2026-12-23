@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TaGo's Coffee</title>
+<meta name="description" content="TaGo's: big flavor coffee, energy drinks and breakfast to go. Born in Delco. All drinks brewed on Crude.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6efe2,#141210);--ink:light-dark(#1a1612,#f6efe2);--soft:light-dark(#5a5046,#c9bfb1);--or:#f28a12;--ordk:light-dark(#b25d00,#ffab45);--card:light-dark(#fffaf1,#1f1b18);--line:light-dark(#e3d7c4,#34302b);--blk:#141210}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Lilita One',Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,50px)}
+a{color:var(--ordk)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--ordk);outline-offset:2px}
+.note{font-size:13px;color:var(--soft)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+<meta name="theme-color" content="#f28a12">
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--blk);color:#f6efe2;padding:10px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+nav .brand{display:flex;align-items:center;gap:10px;color:#f6efe2;text-decoration:none;font-family:'Lilita One',sans-serif;font-size:24px;margin-right:auto}
+nav .links{display:flex;gap:4px;flex-wrap:wrap}
+nav .links a{color:#f6efe2;text-decoration:none;font-weight:600;padding:10px 12px;border-radius:999px}
+nav .links a:hover{background:#2c2724}
+@media(max-width:640px){nav .links{width:100%;overflow-x:auto;flex-wrap:nowrap}nav .links a{flex:none}}
+</style>
+<nav>
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="TaGo's home">
+      TaGo's
+  </a>
+  <div class="links">
+   <a href="#menu">Menu</a><a href="#build">Build a drink</a><a href="#box">Box of Crude</a><a href="#fuel">Fuel cans</a><a href="#merch">Merch</a><a href="#campus">Campus</a><a href="#find">Locations</a><a href="#partner">Partner</a>
+  </div>
+ </div>
+</nav>
+
+<style>
+.hero{background:var(--or);color:#141210;padding-block:clamp(28px,5vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(46px,8vw,96px);line-height:.95}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:34ch;margin:18px 0 26px;font-weight:600}
+.hero .open{display:inline-block;background:#141210;color:#f6efe2;font-weight:800;padding:8px 16px;border-radius:999px;margin-bottom:18px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.b-dark{background:#141210;color:#f6efe2}.b-dark:hover{background:#2c2724}
+.b-light{background:#f6efe2;color:#141210}.b-light:hover{background:#fff}
+.hero .art{width:100%;height:auto;display:block;border-radius:28px;box-shadow:0 24px 60px rgba(20,18,16,.35)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .art{max-width:560px;margin:0 auto}}
+</style>
+<header class="hero band" id="top">
+ <div class="wrap">
+  <div>
+   <span class="open">Born in Delco · First counters open 2027</span>
+   <h1>Brewed on Crude.</h1>
+   <p>A coffee brand built to grow, one neighborhood at a time. Big flavor drinks, energy and breakfast to go, made your way.</p>
+   <div class="cta"><a class="btn b-dark" href="#build">Build your drink</a><a class="btn b-light" href="#menu">See the menu</a></div>
+  </div>
+  <img class="art" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3IL8GsyVOpcybGvBQr3ix02InA3/78b265f9-7bb6-450a-a689-62caf5ae862b.webp" alt="An iced caramel latte and a hot coffee in TaGo's cups on a wooden counter at sunrise" width="1600" height="1200">
+ </div>
+</header>
+
+<style>
+.menu .wrap>p{max-width:60ch;color:var(--soft);margin:12px 0 26px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.cat{background:var(--card);border:2px solid var(--line);border-radius:22px;overflow:hidden}
+.cat img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.cat .in{padding:22px}
+.cat h3{font-size:28px;color:var(--ordk)}
+.cat .sub{font-size:14px;color:var(--soft);margin:2px 0 12px}
+.item{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.item b{display:block}.item span{color:var(--soft);font-size:14px}
+.item em{font-style:normal;font-weight:800;white-space:nowrap}
+</style>
+<section class="menu band" id="menu">
+ <div class="wrap">
+  <h2>The menu</h2>
+  <p>Every coffee drink starts with Crude Coffee, our bold and smooth house roast. Hot or iced, medium or large.</p>
+  <div class="cats" id="cats"></div>
+ </div>
+</section>
+
+<style>
+.build{background:var(--blk);color:#f6efe2}
+.build h2{color:#f6efe2}
+.build .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);margin-top:24px;align-items:start}
+@media(max-width:820px){.build .grid{grid-template-columns:minmax(0,1fr)}}
+fieldset{border:0;padding:0;margin:0 0 22px}
+legend{font-weight:800;font-size:18px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid #4a433d;background:#1f1b18;color:#f6efe2;font:600 15px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:#f28a12;border-color:#f28a12;color:#141210}
+.ticket{background:#f6efe2;color:#141210;border-radius:22px;padding:24px;position:sticky;top:84px}
+.ticket h3{font-size:30px}
+.ticket ul{margin:12px 0;padding-left:20px}
+.ticket .price{font-family:'Lilita One',sans-serif;font-size:48px;color:#b25d00}
+.ticket label{display:block;font-weight:800;margin:14px 0 6px}
+.ticket input{width:100%;min-height:48px;font:16px Inter,sans-serif;padding:0 14px;border-radius:12px;border:2px solid #d7c9b3;background:#fff;color:#141210}
+.ticket .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.b-or{background:#f28a12;color:#141210}.b-or:hover{background:#ff9d2e}
+.b-ghost{background:transparent;color:#141210;border:2px solid #141210}
+.ticket .msg{font-size:14px;min-height:22px;margin-top:8px;font-weight:600}
+@media(max-width:820px){.ticket{position:static}}
+</style>
+<section class="build band" id="build">
+ <div class="wrap">
+  <h2>Build your drink</h2>
+  <p style="max-width:60ch;color:#c9bfb1;margin:12px 0 0">Pick a base, stack your flavors, name it. Invent something great and it could land on the board with your name on it.</p>
+  <div class="grid">
+   <div><img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3IL8GsyVOpcybGvBQr3ix02InA3/a9112374-0cad-4d62-8e26-b60dfe2e7cc3.webp" alt="Caramel syrup pumped over ice at the TaGo's bar" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:22px;margin-bottom:22px" loading="lazy" width="1100" height="825"><div id="opts"></div></div>
+   <aside class="ticket" aria-live="polite">
+    <h3 id="tName">Your drink</h3>
+    <ul id="tList"></ul>
+    <div class="price" id="tPrice">$0.00</div>
+    <label for="dname">Name your creation</label>
+    <input id="dname" maxlength="32" placeholder="The Morning Rush">
+    <div class="row"><button class="btn b-or" id="copy" type="button">Copy my order</button><button class="btn b-ghost" id="reset" type="button">Start over</button></div>
+    <div class="msg" id="msg"></div>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<style>
+.box .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:760px){.box .wrap{grid-template-columns:minmax(0,1fr)}}
+.box .big{font-family:'Lilita One',sans-serif;font-size:clamp(48px,7vw,80px);color:var(--ordk);line-height:1}
+.box ul{padding-left:20px}
+.box img{width:100%;height:auto;display:block;border-radius:22px}
+</style>
+<section class="box band" id="box">
+ <div class="wrap">
+  <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3IL8GsyVOpcybGvBQr3ix02InA3/b7a8a9b2-f6b6-4b43-af0e-14c2204c6233.webp" alt="Box of Crude coffee carrier with cups, cream, sugar and a dozen bagels on a classroom table" loading="lazy" width="1100" height="825">
+  <div>
+   <h2>Box of Crude</h2>
+   <div class="big">$19.99</div>
+   <p>96 oz of Crude Coffee that serves about 10, with cups, cream and sugar. Built for classes, club meetings, team mornings and finals week.</p>
+   <ul><li>Add a dozen bagels and cream cheese for $22</li><li>Order a day ahead</li><li>Drop-off for campus groups and offices</li></ul>
+   <p><a class="btn b-dark" href="sms:+16105550142">Text BOX to (610) 555-0142</a></p>
+   <p class="note">Sample phone number until the shop line is live.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+.cans{background:var(--or);color:#141210}
+.cans .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:820px){.cans .wrap{grid-template-columns:minmax(0,1fr)}}
+.cans img{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 24px 60px rgba(20,18,16,.35)}
+.cans .soon{display:inline-block;background:#141210;color:#f6efe2;font-weight:800;padding:8px 16px;border-radius:999px;margin-bottom:14px}
+.cans ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.cans li{background:#141210;color:#f6efe2;border-radius:16px;padding:12px 16px}
+.cans li b{font-family:'Lilita One',sans-serif;font-weight:400;font-size:22px;color:#f28a12;margin-right:8px}
+</style>
+<section class="cans band" id="fuel">
+ <div class="wrap">
+  <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3IL8GsyVOpcybGvBQr3ix02InA3/e3f7f05b-442d-4763-a1ae-5c544a3bd4e3.webp" alt="Three TaGo's Fuel energy drink cans: Boardwalk, Blue Collar and TaGo Tango" loading="lazy" width="1600" height="900">
+  <div>
+   <span class="soon">Coming soon</span>
+   <h2>TaGo's Fuel, in a can</h2>
+   <p style="font-weight:600;max-width:44ch;margin:12px 0 0">Our counter-made energy drinks are headed for the cooler. Grab-and-go Fuel in three flavors.</p>
+   <ul>
+    <li><b>Boardwalk</b>Strawberry lime</li>
+    <li><b>Blue Collar</b>Blue raspberry</li>
+    <li><b>TaGo Tango</b>Peach mango</li>
+   </ul>
+   <p class="note" style="color:#141210;margin-top:14px">Hitting TaGo's counters first, then store coolers near you.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+.merch{background:var(--blk);color:#f6efe2}
+.merch h2{color:#f6efe2}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:26px}
+.mi{background:#1f1b18;border-radius:22px;overflow:hidden}
+.mi img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.mi div{padding:16px 18px}
+.mi b{font-family:'Lilita One',sans-serif;font-weight:400;font-size:22px;display:block}
+.mi span{color:#c9bfb1;font-size:14px}
+</style>
+<section class="merch band" id="merch">
+ <div class="wrap">
+  <h2>Wear the brand</h2>
+  <p style="max-width:60ch;color:#c9bfb1;margin:12px 0 0">TaGo's gear for the 6 a.m. crowd. The first merch drop lands with the first counters in 2027.</p>
+  <div class="mgrid">
+   <div class="mi"><img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3IL8GsyVOpcybGvBQr3ix02InA3/da6bb42d-d58a-4a02-9aba-17a5525bd0a8.webp" alt="Black TaGo's Coffee hoodie with the Brewed on Crude logo" loading="lazy" width="900" height="900"><div><b>The Crude Hoodie</b><span>Heavyweight black, full logo</span></div></div>
+   <div class="mi"><img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3IL8GsyVOpcybGvBQr3ix02InA3/ab0dbbdf-2090-41a0-84fb-473c8d7a7efa.webp" alt="Black and orange trucker hat with the TaGo's tire patch" loading="lazy" width="900" height="900"><div><b>Tire Trucker</b><span>Embroidered tire patch, orange mesh</span></div></div>
+   <div class="mi"><img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3IL8GsyVOpcybGvBQr3ix02InA3/d7c35cbf-6ca0-4c56-991e-94a75bf74940.webp" alt="Matte black 30 oz TaGo's Coffee tumbler" loading="lazy" width="900" height="900"><div><b>30 oz Tumbler</b><span>Bring it in for a refill discount</span></div></div>
+   <div class="mi"><img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3IL8GsyVOpcybGvBQr3ix02InA3/3601fa68-6955-4670-8bb4-a2f6f9bea04d.webp" alt="TaGo's tee, mug, stickers and keychain with the tire icon" loading="lazy" width="900" height="900"><div><b>The Starter Kit</b><span>Tee, mug, stickers and keychain</span></div></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.campus{background:var(--or);color:#141210}
+.campus .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:760px){.campus .top{grid-template-columns:minmax(0,1fr)}}
+.campus .top img{width:100%;height:auto;display:block;border-radius:22px}
+.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:26px}
+.perk{background:#141210;color:#f6efe2;border-radius:22px;padding:22px}
+.perk .n{font-family:'Lilita One',sans-serif;font-size:40px;color:#f28a12;line-height:1}
+.perk h3{font-size:24px;margin:8px 0 6px}
+.perk p{margin:0;color:#d9cfc0}
+</style>
+<section class="campus band" id="campus">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h2>Made for the 8 a.m. crowd</h2>
+    <p style="max-width:46ch;font-weight:600;margin:14px 0 0">College students, commuters, coaches and early shifts. TaGo's shows up where the mornings start.</p>
+   </div>
+   <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3IL8GsyVOpcybGvBQr3ix02InA3/08114e08-f4b1-433f-82ee-347338c7d5c5.webp" alt="Three college students walking across campus with TaGo's drinks" loading="lazy" width="1100" height="825">
+  </div>
+  <div class="perks">
+   <div class="perk"><div class="n">10%</div><h3>Off with a student ID</h3><p>Every drink, every visit. Show your college ID at the counter.</p></div>
+   <div class="perk"><div class="n">Your name</div><h3>On the board</h3><p>Invent a drink in the builder. The best one each month joins the menu, named after you.</p></div>
+   <div class="perk"><div class="n">The truck</div><h3>At your event</h3><p>TaGo's Food on the Move brings coffee and breakfast to club nights, game days and finals week.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.find .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+@media(max-width:760px){.find .wrap{grid-template-columns:minmax(0,1fr)}}
+.addr{font-family:'Lilita One',sans-serif;font-size:clamp(28px,4vw,40px);line-height:1.1;margin:12px 0}
+.notify{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:22px}
+.notify label{display:block;font-weight:800;margin-bottom:8px}
+.notify input{width:100%;min-height:48px;font:16px Inter,sans-serif;padding:0 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);margin-bottom:12px}
+</style>
+<section class="find band" id="find">
+ <div class="wrap">
+  <div>
+   <h2>Locations</h2>
+   <div class="addr">Coming soon to neighborhood stores across Delaware County.</div>
+   <p>TaGo's counters are opening inside local convenience stores, so your drink is a quick stop on the way to class or work. Locations and opening dates are announced here first.</p>
+  </div>
+  <form class="notify" id="notifyForm">
+   <label for="zip">Tell us where you want TaGo's</label>
+   <input id="zip" inputmode="numeric" maxlength="5" placeholder="Your ZIP code" autocomplete="postal-code">
+   <button class="btn b-dark" type="submit" style="width:100%">Vote for my area</button>
+   <p class="note" id="zipMsg" style="margin:10px 0 0">Votes stay on this device for now; sign-ups go live with the first store.</p>
+  </form>
+ </div>
+</section>
+
+<style>
+.partner{background:var(--blk);color:#f6efe2}
+.partner h2{color:#f6efe2}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin:26px 0}
+.step{border:2px solid #3a342f;border-radius:22px;padding:20px}
+.step b{display:block;font-family:'Lilita One',sans-serif;font-weight:400;font-size:24px;color:#f28a12;margin-bottom:6px}
+.step p{margin:0;color:#d9cfc0}
+</style>
+<section class="partner band" id="partner">
+ <div class="wrap">
+  <h2>Grow with TaGo's</h2>
+  <p style="max-width:60ch;color:#c9bfb1;margin:12px 0 0">One brand, one menu and one playbook, built to open in any store. Every TaGo's counter runs the same drinks, the same look and the same setup, in a small back room with no hood.</p>
+  <div class="steps">
+   <div class="step"><b>The menu</b><p>Signature drinks, energy drinks, Crude Coffee and breakfast to go, priced and ready.</p></div>
+   <div class="step"><b>The setup</b><p>Equipment list, room layout and opening stock, sized for an 8 by 20 ft space.</p></div>
+   <div class="step"><b>The brand</b><p>Cups, stickers, menu boards and a website that sends customers to your door.</p></div>
+   <div class="step"><b>The extras</b><p>Box of Crude group orders, campus programs and truck events that bring in more sales.</p></div>
+  </div>
+  <a class="btn b-or" href="mailto:contact@aigents.help?subject=TaGo%27s%20partnership">Open a TaGo's counter</a>
+  <p class="note" style="color:#c9bfb1">contact@aigents.help</p>
+ </div>
+</section>
+
+<style>
+footer{background:var(--blk);color:#c9bfb1;padding:28px max(5vw,16px)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b{color:#f6efe2;font-family:'Lilita One',sans-serif;font-weight:400;font-size:22px}
+</style>
+<footer>
+ <div class="wrap">
+  <div><b>TaGo's Coffee</b><br>All drinks brewed on Crude™. Delaware County, PA.</div>
+  <div>Part of the TaGo's family, with TaGo's Food on the Move.</div>
+ </div>
+</footer>
+
+<script>
+{
+const IMG={"originals": "https://d2ol7oe51mr4n9.cloudfront.net/user_3IL8GsyVOpcybGvBQr3ix02InA3/02e7b5a1-8f9a-4d36-a5f8-f68781591cae.webp", "fuel": "https://d2ol7oe51mr4n9.cloudfront.net/user_3IL8GsyVOpcybGvBQr3ix02InA3/4dccaf08-4d2b-45c3-948c-06ac866d4034.webp", "crude": "https://d2ol7oe51mr4n9.cloudfront.net/user_3IL8GsyVOpcybGvBQr3ix02InA3/1a46d910-8f57-4207-bb91-777a6c28291a.webp", "sandwich": "https://d2ol7oe51mr4n9.cloudfront.net/user_3IL8GsyVOpcybGvBQr3ix02InA3/16eb3c7a-c96f-4c40-a6b4-7aa66f00aa79.webp", "grab": "https://d2ol7oe51mr4n9.cloudfront.net/user_3IL8GsyVOpcybGvBQr3ix02InA3/dd7dd5db-78b9-485f-8070-43f6c35f21f4.webp"};
+const menu=[
+ {t:"TaGo's Originals",img:"originals",alt:"Four handcrafted iced coffee drinks with cold foam and caramel",s:"Medium / Large",i:[["Knight Shift","Triple-shot mocha, sweet cold foam","$5.75 / 6.50"],["The Jawn","White chocolate mocha, caramel drizzle","$5.75 / 6.50"],["Shore Thing","Coconut vanilla latte","$5.25 / 6.00"],["The MacDade","Hazelnut caramel latte","$5.25 / 6.00"],["Concord Cream","Brown sugar cold brew, sweet cream","$5.00 / 5.75"],["Five Points Chai","Spiced chai latte","$4.75 / 5.50"]]},
+ {t:"TaGo's Fuel",img:"fuel",alt:"Strawberry lime, blue raspberry and peach mango iced energy drinks",s:"Iced energy drinks, medium / large",i:[["Boardwalk","Strawberry lime","$5.25 / 6.00"],["Blue Collar","Blue raspberry, splash of cream","$5.25 / 6.00"],["TaGo Tango","Peach mango","$5.25 / 6.00"]]},
+ {t:"Crude Coffee™",img:"crude",alt:"A cup of black Crude Coffee beside a bag of beans",s:"Our house roast, bold and smooth",i:[["Crude Drip","","$2.50 / 3.25"],["Crude Cold Brew","","$4.00 / 4.75"],["Americano","","$3.50 / 4.25"],["Latte or cappuccino","","$4.50 / 5.25"],["Early Bird, before 7 a.m.","Large drip + any bagel","$5.00"]]},
+ {t:"Breakfast To Go",img:"sandwich",alt:"Pork roll, egg and cheese on a kaiser roll",s:"Egg and American cheese on a bagel, English muffin or kaiser",i:[["The Delco","Pork roll, egg, cheese","$7.25"],["Bacon, egg and cheese","","$6.95"],["Sausage, egg and cheese","","$6.95"],["The Gym Rat","Egg whites, turkey sausage","$6.75"],["Breakfast burrito","Eggs, sausage, potato, salsa","$8.50"]]},
+ {t:"Grab and go",img:"grab",alt:"Bagel with cream cheese, overnight oats, a parfait and muffin tops",s:"Ready when you are",i:[["Egg bites (2)","","$5.25"],["Bagel and cream cheese","","$3.25"],["Overnight oats","","$4.75"],["Yogurt parfait","","$4.50"],["Muffin tops","","$3.25"],["The Knight Deal","Any sandwich + medium drink","$10.99"]]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('cats').innerHTML=menu.map(c=>`<div class="cat"><img src="${IMG[c.img]}" alt="${c.alt}" loading="lazy" width="1100" height="825"><div class="in"><h3>${c.t}</h3><div class="sub">${c.s}</div>${c.i.map(([n,d,p])=>`<div class="item"><div><b>${n}</b>${d?`<span>${d}</span>`:''}</div><em>${p}</em></div>`).join('')}</div></div>`).join('');
+
+const bases=[["Latte",4.5,5.25],["Iced latte",4.5,5.25],["Cold brew",4,4.75],["Crude drip",2.5,3.25],["TaGo's Fuel energy",5.25,6],["Chai latte",4.75,5.5]];
+const flavors=["Vanilla","Caramel","Hazelnut","Coconut","Brown sugar","White mocha","Peach","Mango","Strawberry","Lime","Blue raspberry"];
+const extras=[["Sweet cold foam",1],["Extra shot",1],["Oat milk",.75],["Almond milk",.75],["Breve",.75]];
+const start=d=>{
+ const st={base:d.base??1,size:d.size??0,fl:d.fl??[1,6],ex:d.ex??[0]};if(d.name)document.getElementById('dname').value=d.name;
+ const opts=document.getElementById('opts');
+ const chip=(g,i,label,on)=>`<button type="button" class="chip" data-g="${g}" data-i="${i}" aria-pressed="${on}">${label}</button>`;
+ const draw=()=>{
+  opts.innerHTML=`<fieldset><legend>1. Base</legend><div class="chips">${bases.map((b,i)=>chip('base',i,b[0],st.base===i)).join('')}</div></fieldset>
+  <fieldset><legend>2. Size</legend><div class="chips">${['Medium','Large'].map((s,i)=>chip('size',i,s,st.size===i)).join('')}</div></fieldset>
+  <fieldset><legend>3. Flavors, up to 3 (+$0.75 each)</legend><div class="chips">${flavors.map((f,i)=>chip('fl',i,f,st.fl.includes(i))).join('')}</div></fieldset>
+  <fieldset><legend>4. Extras</legend><div class="chips">${extras.map((x,i)=>chip('ex',i,`${x[0]} +$${x[1].toFixed(2)}`,st.ex.includes(i))).join('')}</div></fieldset>`;
+  const b=bases[st.base];
+  const price=b[1+st.size]+st.fl.length*.75+st.ex.reduce((a,i)=>a+extras[i][1],0);
+  const lines=[`${['Medium','Large'][st.size]} ${b[0].toLowerCase()}, brewed on Crude`,...st.fl.map(i=>flavors[i]),...st.ex.map(i=>extras[i][0])];
+  document.getElementById('tList').innerHTML=lines.map(l=>`<li>${esc(l)}</li>`).join('');
+  document.getElementById('tPrice').textContent='$'+price.toFixed(2);
+  const n=document.getElementById('dname').value.trim();
+  document.getElementById('tName').textContent=n||'Your drink';
+  st.text=`${n?n+': ':''}${lines.join(', ')} ($${price.toFixed(2)})`;
+ };
+ opts.addEventListener('click',e=>{
+  const c=e.target.closest('.chip');if(!c)return;
+  const g=c.dataset.g,i=+c.dataset.i;
+  if(g==='base')st.base=i;else if(g==='size')st.size=i;
+  else{const a=st[g],k=a.indexOf(i);if(k>-1)a.splice(k,1);else if(g!=='fl'||a.length<3)a.push(i);else{document.getElementById('msg').textContent='Three flavors max. Tap one to swap it out.';return}}
+  document.getElementById('msg').textContent='';draw();
+ });
+ document.getElementById('dname').addEventListener('input',draw);
+ document.getElementById('reset').addEventListener('click',()=>{st.base=1;st.size=0;st.fl=[];st.ex=[];document.getElementById('dname').value='';document.getElementById('msg').textContent='';draw()});
+ document.getElementById('copy').addEventListener('click',async()=>{const m=document.getElementById('msg');try{await navigator.clipboard.writeText(st.text);m.textContent='Copied. Show it at the counter or text it to us.'}catch(e){m.textContent=st.text}});
+ draw();
+};
+start({});
+document.getElementById('notifyForm').addEventListener('submit',e=>{e.preventDefault();const z=document.getElementById('zip').value.trim(),m=document.getElementById('zipMsg');if(!/^\d{5}$/.test(z)){m.textContent='Enter a 5-digit ZIP code.';return}try{localStorage.setItem('tagos-zip',z)}catch(_){}m.textContent='Thanks. '+z+' is on our list.';document.getElementById('zip').value=''});
+}
+</script>
+</body>
+</html>
